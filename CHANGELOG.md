@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `tags --format csv` prints tag counts as `tag,count` CSV rows; `--json`
+  cannot be combined with `--format csv`, and `tags rename` rejects `--format` (#496).
 - `similar --format json` prints the matches as single-line JSON, the same as `--json`.
 - `conflicts --format json` prints the conflict JSON on one line; without it the default multi-line JSON is unchanged.
 - `sessions --format csv` prints session counts as `session,count` CSV rows;
