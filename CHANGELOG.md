@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `sessions --format csv` prints session counts as `session,count` CSV rows;
+  `--json` cannot be combined with `--format csv` (#497).
 - `remember --source TEXT` stores where a note came from in the note's
   `source` field; a blank value is rejected with exit code 2.
 - `workspace list --format json` prints the workspace names, stores and current marker as JSON, the same as `--json`.
