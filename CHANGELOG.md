@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Student quickstart guide in `docs/STUDENT-QUICKSTART.md`, linked from the
+  README Quick start, for installing and running first commands (#509).
 - `tags --format csv` prints tag counts as `tag,count` CSV rows; `--json`
   cannot be combined with `--format csv`, and `tags rename` rejects `--format` (#496).
 - `similar --format json` prints the matches as single-line JSON, the same as `--json`.
