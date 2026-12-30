@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `workspace list --format json` prints the workspace names, stores and current marker as JSON, the same as `--json`.
 - `summary --tag TAG` filters the counts, latest notes and Markdown/CSV
   output to notes carrying that tag, without needing `--smart`.
 - `packs list --format json` prints the built-in pack manifests as JSON, the same as `--json`.
