@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `conflicts --format json` prints the conflict JSON on one line; without it the default multi-line JSON is unchanged.
 - `sessions --format csv` prints session counts as `session,count` CSV rows;
   `--json` cannot be combined with `--format csv` (#497).
 - `remember --source TEXT` stores where a note came from in the note's

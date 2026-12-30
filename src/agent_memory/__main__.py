@@ -723,7 +723,8 @@ def cmd_conflicts(args) -> int:
             "scope": args.scope,
             "conflicts": found,
             "count": len(found),
-        }
+        },
+        single_line=args.format == "json",
     )
     return 0
 
@@ -4264,6 +4265,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--scope",
         default="all",
         help="Only check notes applying to this app (default: all scopes).",
+    )
+    p.add_argument(
+        "--format",
+        choices=("json",),
+        help="Print the JSON result on one line.",
     )
     p.set_defaults(func=cmd_conflicts)
 
