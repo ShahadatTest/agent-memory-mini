@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `remember --source TEXT` stores where a note came from in the note's
+  `source` field; a blank value is rejected with exit code 2.
 - `workspace list --format json` prints the workspace names, stores and current marker as JSON, the same as `--json`.
 - `summary --tag TAG` filters the counts, latest notes and Markdown/CSV
   output to notes carrying that tag, without needing `--smart`.
